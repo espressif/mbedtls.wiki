@@ -15,6 +15,7 @@ The following table enlists the Mbed TLS versions present in different branches 
 | **IDF Release Branch**        | **mbedTLS Release** |
 |-------------------------------|---------------------|
 | ``master``                    | v3.x                |
+| ``release/v5.0``              | v3.x                |
 | ``release/v4.4``              | v2.28.x (LTS)       |
 | ``release/v4.3``              | v2.28.x (LTS)       |
 | ``release/v4.2`` and previous | v2.16.12            |
