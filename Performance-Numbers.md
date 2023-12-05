@@ -1,7 +1,7 @@
-Performance Numbers for Sign and Verify Operations Using Different Keys
-------------------------------------------------------------------------
+Performance Numbers for Sign and Verify Operations Using Different Curves
+-------------------------------------------------------------------------
 
-The following table shows the time taken for `sign` and `verify` operation when using various keys:
+The following table shows the time taken for `sign` and `verify` operation when using various curves:
 
 |               |              | **Time (in seconds)** |   |            |
 |---------------|------------- |------------|--------------|------------|
